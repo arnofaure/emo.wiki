@@ -5,7 +5,7 @@ Emo is pretty simple to use.
 ## 1: Choose the emotion
 Your child can choose between different emotion he might feel on the bottom of the page:
 
-[Emo-Emotion]()
+![Emo-Emotion]()
 
 She/He can choose between:
 * Happy
@@ -20,7 +20,7 @@ She/He can choose between:
 ## 2: Choose the "level" of this emotion
 Your child can choose the level of his feeling with the slider on the left.
 
-[Emo-Slider-Emotion]()
+![Emo-Slider-Emotion]()
 
 For example she/he can be :
 1. Happy
@@ -31,7 +31,7 @@ For example she/he can be :
 ## 3: Choose the solution
 One your child selected her/his feelings, click on the bulb to find a solution that could help her/him deal with her/his feeling.
 
-[Emo-Solution]()
+![Emo-Solution]()
 
 She/He can choose between:
 * Hug
