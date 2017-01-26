@@ -1,1 +1,42 @@
-Welcome to the emo wiki!
+Emo is a friend who can help your child (3-6) expresses her/his feelings and find a solution with you.
+
+Emo is pretty simple to use.
+
+## 1: Choose the emotion
+Your child can choose between different emotion he might feel on the bottom of the page:
+
+![Emo-Emotion]()
+
+She/He can choose between:
+* Happy
+* Sad
+* Angry
+* Afraid
+* Tired
+* Shy
+* Bored
+* Confused
+
+## 2: Choose the "level" of this emotion
+Your child can choose the level of his feeling with the slider on the left.
+
+![Emo-Slider-Emotion]()
+
+For example she/he can be :
+1. Happy
+2. Very Happy
+3. Very Very Happy
+
+
+## 3: Choose the solution
+One your child selected her/his feelings, click on the bulb to find a solution that could help her/him deal with her/his feeling.
+
+![Emo-Solution]()
+
+She/He can choose between:
+* Hug
+* Be Alome
+* Talk
+* Sleep
+* Share
+* Need help
