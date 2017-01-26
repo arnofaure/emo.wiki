@@ -10,7 +10,7 @@ If you want to **help translate** Emo, it's very easy!
 
 You just have to copy and paste the text below:
 
-`
+```
 {
     "question": "How do you feel today?",
     "happy": "Happy",
@@ -30,4 +30,4 @@ You just have to copy and paste the text below:
     "help": "Need Help"
 }
 
-`
+```
