@@ -1,4 +1,16 @@
-# Welcome to the imo wiki!
+# Welcome to the Emo wiki!
 
-Aliquid quis harum ut voluptatem. Aut laboriosam sunt libero. Dolorem ipsa quo aspernatur.
-Magnam ab autem aspernatur et tenetur quidem accusantium incidunt. Eum numquam eum deserunt. Et ducimus ut consectetur suscipit vel animi qui fugiat. Eius nam quas sit placea…
+Emo is pretty simple to use.
+
+### First
+Your child can choose between different emotion he might feel on the bottom of the page:
+
+She/He can choose between:
+* Happy
+* Sad
+* Angry
+* Afraid
+* Tired
+* Shy
+* Bored
+* Confused
