@@ -1,5 +1,5 @@
-Emo is created by [@arnofaure](https://github.com/arnofaure) and his son Nil under [UNTIL](https://www.untilstudio.ca/) - Cultural & Educational Materials For Children.
+Emo was created by [@arnofaure](https://github.com/arnofaure) and his son Nil under [UNTIL](https://www.untilstudio.ca/) - Cultural & Educational Materials For Children.
 
-Emo is under an  Attribution-NonCommercial-NoDerivatives 4.0 International License [(CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/). Which means you are free to **Share** — **copy** and **redistribute** the material in any medium or format.
+Emo is under an  [Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/). Which means you are free to **Share** — **copy** and **redistribute** the material in any medium or format.
 
-2017.
+(CC BY-NC-ND 4.0) - 2017
