@@ -42,3 +42,6 @@ She/He can choose between:
 * Sleep
 * Share
 * Need help
+
+### You can help translate Emo in your own language!
+It's very easy, please visit the [Translate Emo page](Translate Emo)
