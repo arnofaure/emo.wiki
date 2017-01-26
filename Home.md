@@ -10,6 +10,7 @@ Your child can choose between different emotion he might feel on the bottom of t
 ![Emo-Emotion]()
 
 She/He can choose between:
+
 * Happy
 * Sad
 * Angry
@@ -25,6 +26,7 @@ Your child can choose the level of his feeling with the slider on the left.
 ![Emo-Slider-Emotion]()
 
 For example she/he can be :
+
 1. Happy
 2. Very Happy
 3. Very Very Happy
@@ -45,3 +47,6 @@ She/He can choose between:
 
 ### You can help translate Emo in your own language!
 It's very easy, visit the [Translate Emo page](Translate Emo) to know more.
+
+### Disclaimer
+This app is not intended to replace a specialist advice. I created this app with my son without, I'm not a pediatrician and I don't have any official diploma in the psychology field. I'm just a father of a 6-year-old who wanted to communicate and try to let my son expresses his own feelings.
