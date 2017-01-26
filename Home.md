@@ -19,7 +19,7 @@ She/He can choose between:
 * Bored
 * Confused
 
-## 2: Choose the "level" of this emotion
+## 2: Choose the "level" of the emotion
 Your child can choose the level of his feeling with the slider on the left.
 
 ![Emo-Slider-Emotion]()
@@ -44,4 +44,4 @@ She/He can choose between:
 * Need help
 
 ### You can help translate Emo in your own language!
-It's very easy, please visit the [Translate Emo page](Translate Emo)
+It's very easy, visit the [Translate Emo page](Translate Emo) to know more.
