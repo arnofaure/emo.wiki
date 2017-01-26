@@ -1,6 +1,6 @@
 # Welcome to the EMO wiki!
 
-Emo is a friend who can help your child (3-6) expresses her/his feelings and find a solution with you.
+Emo is a friendly webapp who can help your child (3-6) expresses her/his feelings and find a solution with you.
 
 Emo is pretty simple to use.
 
