@@ -39,4 +39,4 @@ YOUR FIRST NAME: write here your name, so I can credit you
 
 ```
 
-Once your done, send me a text file `.txt` at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest. Thanks for making **Emo** international.
+Once you're done, send me a text file `.txt` at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest. Thanks for making **Emo** international.
