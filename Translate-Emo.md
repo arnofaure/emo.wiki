@@ -11,9 +11,13 @@ If you want to **help translate** Emo, it's very easy!
 You just have to copy and paste the text below, and translate it into your own language.
 
 > For example:
-replace "Happy" by "Heureux" in French.
+replace "Happy" by "Heureux" we your mother tongue is le *français*.
 
-Please keep your word(s) in "quotation mark". Thanks.
+**Just 2 small rules to follow**
+- Keep your word(s) in "quotation marks"
+- Keep it short
+
+Thank You.
 
 ```
 
