@@ -33,3 +33,5 @@ YOUR FIRST NAME:
     "Need Help"
 
 ```
+
+Once your done, send me a text file at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest. Thanks for making **Emo** international.
