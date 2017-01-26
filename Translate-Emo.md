@@ -8,26 +8,28 @@ If you want to **help translate** Emo, it's very easy!
 
 ## Section 2: Translate with a text file
 
-You just have to copy and paste the text below:
+You just have to copy and paste the text below, and translate it into your own language.
 
 ```
-{
-    "question": "How do you feel today?",
-    "happy": "Happy",
-    "sad": "Sad",
-    "angry": "Angry",
-    "afraid": "Afraid",
-    "tired": "Tired",
-    "shy": "Shy",
-    "bored": "Bored",
-    "confused": "Confused",
-    "what": "What Could Help You?",
-    "hug": "Hug",
-    "alone": "Be Alone",
-    "talk": "Talk",
-    "sleep": "Sleep",
-    "share": "Share",
-    "help": "Need Help"
-}
+
+LANGUAGE:
+YOUR FIRST NAME:
+
+    "How do you feel today?"
+    "Happy"
+    "Sad"
+    "Angry"
+    "Afraid"
+    "Tired"
+    "Shy"
+    "Bored"
+    "Confused"
+    "What Could Help You?"
+    "Hug"
+    "Be Alone"
+    "Talk"
+    "Sleep"
+    "Share"
+    "Need Help"
 
 ```
