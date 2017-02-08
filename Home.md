@@ -35,7 +35,7 @@ For example she/he can be :
 ## 3: Choose the solution
 One your child selected her/his feelings, click on the bulb to find a solution that could help her/him deal with her/his feeling.
 
-![Emo-Solution]()
+![Emo-Solution](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-find-solution.gif)
 
 She/He can choose between:
 * Hug
