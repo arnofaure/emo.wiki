@@ -14,6 +14,9 @@ but you can **help him speaks even more languages**, it's very easy!
 - Copy and paste the code below:
 
 ```
+LANGUAGE: Write here the name of your language
+YOUR FIRST NAME: write here your name, so I can credit you
+
 {
     "question": "How do you feel today?",
     "happy": "Happy",
@@ -40,9 +43,13 @@ but you can **help him speaks even more languages**, it's very easy!
 > For example:
 replace "Happy" by "Heureux" if your mother tongue is le *français*.
 
+- Once you're done, send me an email (with the `.json`file attached) at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest.
+
 **Just 2 small rules to follow**:
 - Keep your word(s) in "quotation marks"
 - Keep it short
+
+
 
 ## Section 2: Translate with an e-mail
 
@@ -79,6 +86,6 @@ YOUR FIRST NAME: write here your name, so I can credit you
 - Keep your word(s) in "quotation marks"
 - Keep it short
 
-Thank You.
+Once you're done, send me an email (or a text file `.txt`) at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest.
 
-Once you're done, send me an email (or a text file `.txt`) at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest. Thanks for making **Emo** international.
+Thanks for making **Emo** international.
