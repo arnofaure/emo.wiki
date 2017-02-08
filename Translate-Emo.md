@@ -1,23 +1,55 @@
-If you want to **help translate** Emo, it's very easy!
+## Emo already speaks:
+- English
+- French
+- ...
 
-* Do you know how to use github and what does a json file mean? If so **read the section 1**
-* If you don't know what I have just said, no worries, **read section 2**
+but you can **help him speaks even more languages**, it's very easy!
 
-## Section 1: Translate with github
+- Do you know what is a `.json` file? If so [**read the section 1**](#section-1-translate-with-a-json-file)
+- If you don't know what I have just said, no worries, [**read section 2**](#section-2-translate-with-an-e-mail)
 
+## Section 1: Translate with a .json file
 
-## Section 2: Translate with a text file
+- Create a new json file and name it `emotion-ln.json` (replace "**ln**" with your language, for example "fr" for "French"
+- Copy and paste the code below:
+
+```
+{
+    "question": "How do you feel today?",
+    "happy": "Happy",
+    "sad": "Sad",
+    "angry": "Angry",
+    "afraid": "Afraid",
+    "tired": "Tired",
+    "shy": "Shy",
+    "bored": "Bored",
+    "confused": "Confused",
+    "what": "What Could Help You?",
+    "hug": "Hug",
+    "alone": "Be Alone",
+    "talk": "Talk",
+    "sleep": "Sleep",
+    "share": "Share",
+    "help": "Need Help"
+}
+
+```
+
+- Translate all the words
+
+> For example:
+replace "Happy" by "Heureux" if your mother tongue is le *français*.
+
+**Just 2 small rules to follow**:
+- Keep your word(s) in "quotation marks"
+- Keep it short
+
+## Section 2: Translate with an e-mail
 
 You just have to copy and paste the text below, and translate it into your own language.
 
 > For example:
-replace "Happy" by "Heureux" we your mother tongue is le *français*.
-
-**Just 2 small rules to follow**
-- Keep your word(s) in "quotation marks"
-- Keep it short
-
-Thank You.
+replace "Happy" by "Heureux" if your mother tongue is le *français*.
 
 ```
 
@@ -43,4 +75,10 @@ YOUR FIRST NAME: write here your name, so I can credit you
 
 ```
 
-Once you're done, send me a text file `.txt` at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest. Thanks for making **Emo** international.
+**Just 2 small rules to follow**:
+- Keep your word(s) in "quotation marks"
+- Keep it short
+
+Thank You.
+
+Once you're done, send me an email (or a text file `.txt`) at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest. Thanks for making **Emo** international.
