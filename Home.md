@@ -23,7 +23,7 @@ She/He can choose between:
 ## 2: Choose the "level" of the emotion
 Your child can choose the level of his feeling with the slider on the left.
 
-![Emo-Slider-Emotion]()
+![Emo-Slider-Emotion](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-slider-emotion.gif)
 
 For example she/he can be :
 
