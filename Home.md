@@ -39,7 +39,7 @@ One your child selected her/his feelings, click on the bulb to find a solution t
 
 She/He can choose between:
 * Hug
-* Be Alome
+* Be Alone
 * Talk
 * Sleep
 * Share
