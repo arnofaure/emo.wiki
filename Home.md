@@ -45,7 +45,7 @@ She/He can choose between:
 * Share
 * Need help
 
-## You can help translate Emo in your own language!
+## You can help Emo to speak in your own language!
 It's very easy, visit the [Translate Emo page](Translate Emo) to know more.
 
 ### Disclaimer
