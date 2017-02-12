@@ -1,6 +1,6 @@
 # Welcome to the EMO wiki!
 
-Emo is a friendly web app who can help your child express her/his feelings and find a solution with you.
+Emo is a friendly web app to help your child express her/his feelings and find a solution with you.
 
 Emo is pretty simple to use.
 
