@@ -1,10 +1,10 @@
 # Welcome to the EMO wiki!
 
-Emo is a friendly webapp who can help your child (3-6) expresses her/his feelings and find a solution with you.
+Emo is a friendly web app who can help your child express her/his feelings and find a solution with you.
 
 Emo is pretty simple to use.
 
-## 1: Choose the emotion
+## 1: Choose the Emotion
 Your child can choose between different emotion he might feel on the bottom of the page:
 
 ![Emo-Emotion](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-choose-emotion.gif)
@@ -20,7 +20,7 @@ She/He can choose between:
 * Bored
 * Confused
 
-## 2: Choose the "level" of the emotion
+## 2: Choose the "Level" of the Emotion
 Your child can choose the level of her/his feeling with the slider on the left.
 
 ![Emo-Slider-Emotion](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-slider-emotion.gif)
@@ -32,7 +32,7 @@ For example she/he can be :
 3. Very Very Happy
 
 
-## 3: Choose the solution
+## 3: Choose a Solution
 One your child selected her/his feelings, click on the bulb to find a solution that could help her/him deal with her/his feeling.
 
 ![Emo-Solution](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-find-solution.gif)
