@@ -1,10 +1,12 @@
 # Welcome to the EMO wiki!
 
-![Emo Thumb](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-thumb.jpg)
-
 Emo is a friendly web app to help your child express her/his feelings and find a solution with you[*](#disclaimer).
 
-Emo is pretty simple to use.
+![Emo Thumb](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-thumb.jpg)
+
+
+
+Emo is **pretty simple to use**.
 
 ## 1: Choose the Emotion
 Your child can choose between different emotion he might feel on the bottom of the page:
