@@ -6,7 +6,7 @@
 but you can **help him speaks even more languages**, it's very easy!
 
 - Do you know what is a `.json` file? If so [**read the section 1**](#section-1-translate-with-a-json-file)
-- If you don't know what I have just said, no worries, [**read section 2**](#section-2-translate-with-an-e-mail)
+- If you don't, no worries, [**read section 2**](#section-2-translate-with-an-e-mail)
 
 ## Section 1: Translate with a .json file
 
