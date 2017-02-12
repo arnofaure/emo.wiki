@@ -16,6 +16,7 @@ but you can **help him speaks even more languages**, it's very easy!
 ```
 LANGUAGE: Write here the name of your language
 YOUR FIRST NAME: write here your name, so I can credit you
+YOUR GITHUB ADDRESS: if you have one
 
 {
     "question": "How do you feel today?",
@@ -33,7 +34,8 @@ YOUR FIRST NAME: write here your name, so I can credit you
     "talk": "Talk",
     "sleep": "Sleep",
     "share": "Share",
-    "help": "Need Help"
+    "help": "Need Help",
+    "solution": "You will feel better soon!"
 }
 
 ```
@@ -79,6 +81,7 @@ YOUR FIRST NAME: write here your name, so I can credit you
     "Sleep"
     "Share"
     "Need Help"
+    "You will feel better soon!"
 
 ```
 
