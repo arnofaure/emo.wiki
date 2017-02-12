@@ -1,6 +1,6 @@
 # Welcome to the EMO wiki!
 
-Emo is a friendly web app to help your child express her/his feelings and find a solution with you.
+Emo is a friendly web app to help your child express her/his feelings and find a solution with you.[*]()
 
 Emo is pretty simple to use.
 
@@ -48,5 +48,5 @@ She/He can choose between:
 ## You can help Emo to speak in your own language!
 It's very easy, visit the [Translate Emo page](Translate Emo) to know more.
 
-### Disclaimer
+## Disclaimer
 This app is not intended to replace a specialist advice. I created this app with my son, I'm not a pediatrician and I don't have any official diploma in the psychology field. I'm just a father of a 6-year-old who wanted to communicate and try to let my son expresses his own feelings.
