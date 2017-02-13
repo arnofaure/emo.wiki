@@ -45,7 +45,7 @@ YOUR GITHUB ADDRESS: if you have one
 > For example:
 replace "Happy" by "Heureux" if your mother tongue is le *français*.
 
-- Once you're done, send me an email (with the `.json`file attached) at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest.
+- Once you're done, send me an email (with the `.json`file attached) at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest. Thanks.
 
 **Just 2 small rules to follow**:
 - Keep your word(s) in "quotation marks"
