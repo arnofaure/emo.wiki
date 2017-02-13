@@ -25,7 +25,7 @@ She/He can choose between:
 * Confused
 
 ## 2: Choose the "Level" of the Emotion
-**Once she/he chose the emotion**, a slider will appear on the left and your child can choose the level of her/his feeling.
+**Once she/he chose the emotion**, a slider will appear on the left and your child can choose the "level" of her/his feeling.
 
 ![Emo-Slider-Emotion](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-slider-emotion.gif)
 
