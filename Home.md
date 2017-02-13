@@ -9,7 +9,7 @@
 Emo is **pretty simple to use**.
 
 ## 1: Choose the Emotion
-Your child can choose between different emotion he might feel on the bottom of the page:
+On the bottom of the page, Your child can choose between different emotions he might feel:
 
 ![Emo-Emotion](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-choose-emotion.gif)
 
