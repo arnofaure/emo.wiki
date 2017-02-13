@@ -1,7 +1,8 @@
 ## Emo already speaks:
 - English
 - French
-- ...
+- German (Thanks to Lars & Semjon Bibow (@hablwgq))
+-...
 
 but you can **help him speak even more languages**, it's very easy!
 
