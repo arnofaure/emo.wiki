@@ -53,4 +53,4 @@ She/He can choose between:
 It's very easy, visit the [Translate Emo page](Translate Emo) to know more.
 
 ## Disclaimer
-This app is not intended to replace a specialist advice. I created this app with my son, I'm not a pediatrician and I don't have any official diploma in the psychology field. I'm just a father of a 6-year-old who wanted to let my son expresses his own feelings.
+This app is not intended to replace a specialist advice. I created this app with my son, I'm not a pediatrician and I don't have any official diploma in the psychology field. I'm just a father of a 6-year-old who wanted to let my son express his own feelings.
