@@ -25,7 +25,7 @@ She/He can choose between:
 * Confused
 
 ## 2: Choose the "Level" of the Emotion
-Your child can choose the level of her/his feeling with the slider on the left.
+**Once she/he chose the emotion**, a slider will appear on the left and your child can choose the level of her/his feeling.
 
 ![Emo-Slider-Emotion](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-slider-emotion.gif)
 
@@ -37,7 +37,7 @@ For example she/he can be :
 
 
 ## 3: Choose a Solution
-One your child selected her/his feelings, click on the bulb to find a solution that could help her/him deal with her/his feeling.
+Then, **click on the light bulb** to find a solution that could help her/him deal with her/his feeling.
 
 ![Emo-Solution](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-find-solution.gif)
 
