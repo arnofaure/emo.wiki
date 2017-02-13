@@ -1,6 +1,6 @@
 # Welcome to the EMO wiki!
 
-Emo is a friendly web app to help your child express her/his feelings and find a solution with you[*](#disclaimer).
+[**Emo**](https://untilstudio.ca/emo) is a friendly web app to help your child express her/his feelings and find a solution with you[*](#disclaimer).
 
 ![Emo Thumb](https://github.com/arnofaure/emo/blob/master/for-wiki/emo-thumb.jpg)
 
