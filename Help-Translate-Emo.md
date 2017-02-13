@@ -11,7 +11,7 @@ but you can **help him speak even more languages**, it's very easy!
 ## Section 1: Translate with a .json file
 
 - Create a new json file and name it `emotion-ln.json` (replace "**ln**" with your language, for example "fr" for "French"
-- Copy and paste the code below:
+- Copy and paste the code below
 
 ```
 LANGUAGE: Write here the name of your language
