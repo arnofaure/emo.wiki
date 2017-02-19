@@ -2,6 +2,7 @@
 - English
 - French
 - German (Thanks to Lars & [Semjon](https://github.com/hablwgq))
+- Spanish (Thanks to Carolina)
 - ...
 
 but you can **help him speak even more languages**, it's very easy!
