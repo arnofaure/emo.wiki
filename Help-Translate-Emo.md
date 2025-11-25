@@ -91,6 +91,6 @@ YOUR FIRST NAME: write here your name, so I can credit you
 - Keep your word(s) in "quotation marks"
 - Keep it short
 
-Once you're done, send me an email (or a text file `.txt`) at: [arno@studionora.ca](mailto:arno@studionora.ca) and I will take care of the rest.
+Once you're done, send me an email (or a text file `.txt`) at: [arno@arnofaure.com](mailto:arno@arnofaure.com) and I will take care of the rest.
 
 Thanks for making **Emo** international.
